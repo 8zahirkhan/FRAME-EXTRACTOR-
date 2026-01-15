@@ -1,0 +1,7 @@
+{
+  "name": "Copy of HD Frame Extractor Pro",
+  "description": "A professional-grade tool to extract 100% original quality HD frames from your videos with smart AI analysis capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
